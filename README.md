@@ -8,9 +8,9 @@ Entry for the [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/bounty/
 
 ## The joke
 
-> My phone held 1% for twenty minutes, then died the exact second my bank sent the OTP. That wasn't low battery — that was sabotage.
+> My phone clung to 1% for twenty minutes, then died the exact second my bank sent the OTP. That wasn't low battery — that was sabotage.
 
-130 characters, one line.
+134 characters, one line.
 
 ## Why this line
 
