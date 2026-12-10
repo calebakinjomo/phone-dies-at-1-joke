@@ -9,7 +9,7 @@ this file.
 
 import os
 
-JOKE = "My phone held 1% for twenty minutes, then died the exact second my bank sent the OTP. That wasn\u2019t low battery \u2014 that was sabotage."
+JOKE = "My phone clung to 1% for twenty minutes, then died the exact second my bank sent the OTP. That wasn\u2019t low battery \u2014 that was sabotage."
 
 OUTPUT_PATH = "/output/entry.txt"
 
